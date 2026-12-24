@@ -1,0 +1,5604 @@
+{
+  "source": "datameet/railways (CC0, ~2016 sample timetables)",
+  "generatedAt": "2026-12-24T11:12:44.375Z",
+  "stations": [
+    {
+      "code": "ADI",
+      "name": "Ahmedabad Jn",
+      "city": "Ahmedabad",
+      "state": "India",
+      "aliases": [
+        "amdavad",
+        "ahmedabad"
+      ]
+    },
+    {
+      "code": "AJH",
+      "name": "Ajhai",
+      "city": "Ajhai",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "AIR",
+      "name": "Alindra Road",
+      "city": "Alindra Road",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "ABH",
+      "name": "Ambarnath",
+      "city": "Ambarnath",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "ANAS",
+      "name": "Anas",
+      "city": "Anas",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "AKV",
+      "name": "Ankleshwar Jn",
+      "city": "Ankleshwar",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BUD",
+      "name": "Badlapur",
+      "city": "Badlapur",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BJG",
+      "name": "Bajrangarh",
+      "city": "Bajrangarh",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BJW",
+      "name": "Bajva",
+      "city": "Bajva",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BMI",
+      "name": "Bamnia",
+      "city": "Bamnia",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BAI",
+      "name": "Bassi",
+      "city": "Bassi",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BWL",
+      "name": "Bawal",
+      "city": "Bawal",
+      "state": "Haryana",
+      "aliases": []
+    },
+    {
+      "code": "BXN",
+      "name": "Bayana Jn",
+      "city": "Bayana",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "BGW",
+      "name": "Begdewadi",
+      "city": "Begdewadi",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BRNA",
+      "name": "Berawanya",
+      "city": "Berawanya",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BH",
+      "name": "Bharuch Jn",
+      "city": "Bharuch",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BWM",
+      "name": "Bhawani Mandi",
+      "city": "Bhawani Mandi",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BLD",
+      "name": "Bhilad",
+      "city": "Bhilad",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "BVS",
+      "name": "Bhivpuri Road",
+      "city": "Bhivpuri Road",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BRRD",
+      "name": "Bordi Road",
+      "city": "Bordi",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "CPN",
+      "name": "Champaner RD Jn",
+      "city": "Champaner RD",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "DRD",
+      "name": "Dahanu Road",
+      "city": "Dahanu",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "DHD",
+      "name": "Dahod",
+      "city": "Dahod",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "DARA",
+      "name": "Dara",
+      "city": "Dara",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "DO",
+      "name": "Dausa",
+      "city": "Dausa",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "DEE",
+      "name": "Delhi Sarai Rohilla",
+      "city": "Delhi",
+      "state": "Delhi NCT",
+      "aliases": []
+    },
+    {
+      "code": "NDLS",
+      "name": "New Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "aliases": [
+        "delhi",
+        "new delhi"
+      ]
+    },
+    {
+      "code": "NZM",
+      "name": "Delhi H Nizamuddin",
+      "city": "Delhi",
+      "state": "India",
+      "aliases": [
+        "delhi",
+        "nizamuddin"
+      ]
+    },
+    {
+      "code": "DNHK",
+      "name": "Dhindhora Hkmkd",
+      "city": "Dhindhora",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "DI",
+      "name": "Dombivili",
+      "city": "Dombivili",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "GGC",
+      "name": "Gangapur City",
+      "city": "Gangapur",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "GRWD",
+      "name": "Ghorawadi",
+      "city": "Ghorawadi",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "GDA",
+      "name": "Godhra Jn",
+      "city": "Godhra",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "GTE",
+      "name": "Gothaj",
+      "city": "Gothaj",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "GTX",
+      "name": "Gothangam",
+      "city": "Gothangam",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "GHH",
+      "name": "Garhi Harsaru",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "aliases": []
+    },
+    {
+      "code": "IHP",
+      "name": "Inchhapuri",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "aliases": []
+    },
+    {
+      "code": "GQL",
+      "name": "Gurla",
+      "city": "Gurla",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "HAT",
+      "name": "Hathuran",
+      "city": "Hathuran",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "HDL",
+      "name": "Hodal",
+      "city": "Hodal",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "IDG",
+      "name": "Indargarh",
+      "city": "Indargarh",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "JP",
+      "name": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "aliases": [
+        "jaipur"
+      ]
+    },
+    {
+      "code": "JRS",
+      "name": "Joravasan",
+      "city": "Joravasan",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "KLVA",
+      "name": "Kalva",
+      "city": "Kalva",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KYN",
+      "name": "Kalyan Jn",
+      "city": "Kalyan",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KMST",
+      "name": "Kamshet",
+      "city": "Kamshet",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KNHE",
+      "name": "Kanhe",
+      "city": "Kanhe",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KJMG",
+      "name": "Kanjur Marg",
+      "city": "Kanjur Marg",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KPZ",
+      "name": "Kapren",
+      "city": "Kapren",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "HAN",
+      "name": "Hindaun City",
+      "city": "Karauli",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "SMBJ",
+      "name": "Shri Mahabirji",
+      "city": "Karauli",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "KJT",
+      "name": "Karjat",
+      "city": "Karjat",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KSWD",
+      "name": "Kasar Wadi",
+      "city": "Kasar Wadi",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KSPR",
+      "name": "Kashipura Sarar",
+      "city": "Kashipura Sarar",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KRH",
+      "name": "Khairthal",
+      "city": "Khairthal",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "KRSA",
+      "name": "Kharsaliya",
+      "city": "Kharsaliya",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KIM",
+      "name": "Kim",
+      "city": "Kim",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KOPR",
+      "name": "Kopar Road",
+      "city": "Kopar Road",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KSB",
+      "name": "Kosamba Jn",
+      "city": "Kosamba",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KOTA",
+      "name": "Kota Jn",
+      "city": "Kota",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "CLA",
+      "name": "Kurla Jn",
+      "city": "Kurla",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KRLS",
+      "name": "Kurlas",
+      "city": "Kurlas",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KTA",
+      "name": "Kushtala",
+      "city": "Kushtala",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "LBN",
+      "name": "Laban",
+      "city": "Laban",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "LKE",
+      "name": "Lakheri",
+      "city": "Lakheri",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "LKD",
+      "name": "Lakodara",
+      "city": "Lakodara",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "LMK",
+      "name": "Limkheda",
+      "city": "Limkheda",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "LNL",
+      "name": "Lonavala",
+      "city": "Lonavala",
+      "state": "India",
+      "aliases": [
+        "lonavla",
+        "lonavala"
+      ]
+    },
+    {
+      "code": "LNR",
+      "name": "Luni Richha",
+      "city": "Luni Richha",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "MEP",
+      "name": "Mahidpur Road",
+      "city": "Mahidpur Road",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "MKH",
+      "name": "Malakhera",
+      "city": "Mala Khera",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "MVL",
+      "name": "Malavli",
+      "city": "Malavli",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "MAM",
+      "name": "Mangal Mahudi",
+      "city": "Mangal Mahudi",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "MRL",
+      "name": "Maroli",
+      "city": "Maroli",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "MTJ",
+      "name": "Mathura Jn",
+      "city": "Mathura",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "MGN",
+      "name": "Meghnagar",
+      "city": "Meghnagar",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "MYGL",
+      "name": "Miyagam Karjan Junction Ng",
+      "city": "Miyagam Karjan Junction Ng",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BCT",
+      "name": "Mumbai Central",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": [
+        "mumbai",
+        "mmct",
+        "mumbai central",
+        "bombay"
+      ]
+    },
+    {
+      "code": "BDTS",
+      "name": "Mumbai Bandra Terminus",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": [
+        "mumbai",
+        "bandra",
+        "bombay"
+      ]
+    },
+    {
+      "code": "BVI",
+      "name": "Borivali",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "CHG",
+      "name": "Mumbai Chinchpokli",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "CRD",
+      "name": "Mumbai Currey Road",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "CSTM",
+      "name": "Mumbai CST",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": [
+        "mumbai",
+        "csmt",
+        "cstm",
+        "vt",
+        "bombay"
+      ]
+    },
+    {
+      "code": "DDR",
+      "name": "Mumbai Dadar West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": [
+        "mumbai",
+        "dadar",
+        "bombay"
+      ]
+    },
+    {
+      "code": "DIC",
+      "name": "Dahisar",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "DR",
+      "name": "Mumbai Dadar Central",
+      "city": "Mumbai",
+      "state": "India",
+      "aliases": [
+        "mumbai",
+        "dadar",
+        "bombay"
+      ]
+    },
+    {
+      "code": "GMN",
+      "name": "Goregaon",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "KHAR",
+      "name": "Khar",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "KILE",
+      "name": "Kandivli",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "LTT",
+      "name": "Lokmanya Tilak Term",
+      "city": "Mumbai",
+      "state": "India",
+      "aliases": [
+        "mumbai",
+        "kurla",
+        "bombay"
+      ]
+    },
+    {
+      "code": "STC",
+      "name": "Santa Cruz",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "SIN",
+      "name": "Mumbai Sion",
+      "city": "Mumbai Sion",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "NIU",
+      "name": "Nabipur",
+      "city": "Nabipur",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "ND",
+      "name": "Nadiad Jn",
+      "city": "Nadiad",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "NAD",
+      "name": "Nagda Jn",
+      "city": "Nagda",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "NIG",
+      "name": "Naigaon",
+      "city": "Naigaon West",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "NDR",
+      "name": "Nandesari",
+      "city": "Nandesari",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "NKH",
+      "name": "Nathukheri",
+      "city": "Nathukheri",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "ACL",
+      "name": "Ancheli",
+      "city": "Navsari",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "NVS",
+      "name": "Navsari",
+      "city": "Navsari",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "DGI",
+      "name": "Dungri",
+      "city": "NH 8",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "PDI",
+      "name": "Palasdari",
+      "city": "Palasdari",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "PAO",
+      "name": "Panoli",
+      "city": "Panoli",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "PMP",
+      "name": "Pimpri",
+      "city": "Pimpri",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "PUNE",
+      "name": "Pune Jn",
+      "city": "Pune",
+      "state": "India",
+      "aliases": [
+        "poona",
+        "pune"
+      ]
+    },
+    {
+      "code": "RMA",
+      "name": "Ramganj Mandi",
+      "city": "Ramganj Mandi",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "RNO",
+      "name": "Ranoli",
+      "city": "Ranoli",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "RTM",
+      "name": "Ratlam Jn",
+      "city": "Ratlam",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "RWJ",
+      "name": "Rawania Dungar",
+      "city": "Rawania Dungar",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "PM",
+      "name": "Palam",
+      "city": "Sadh Nagar I",
+      "state": "Delhi NCT",
+      "aliases": []
+    },
+    {
+      "code": "SJN",
+      "name": "Sanjan",
+      "city": "Sanjan",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "PDZ",
+      "name": "Pilioda",
+      "city": "SH 1",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "CRG",
+      "name": "Churaman Nagri",
+      "city": "SH 33",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "MSRP",
+      "name": "Murhesi Rampur",
+      "city": "SH 33",
+      "state": "Uttar Pradesh",
+      "aliases": []
+    },
+    {
+      "code": "FSP",
+      "name": "Fateh Singhpura",
+      "city": "State Highway 1",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "GLNA",
+      "name": "Gulana",
+      "city": "State Highway 25",
+      "state": "Rajasthan",
+      "aliases": []
+    },
+    {
+      "code": "BHET",
+      "name": "Bhestan",
+      "city": "Surat",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "ST",
+      "name": "Surat",
+      "city": "Surat",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "THK",
+      "name": "Thakruli",
+      "city": "Thakruli",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "KLV",
+      "name": "Kelva Road",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "SAH",
+      "name": "Saphale",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "TNA",
+      "name": "Thane",
+      "city": "Thane",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "VGN",
+      "name": "Vangaon",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "VR",
+      "name": "Virar",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "BSR",
+      "name": "Vasai Road",
+      "city": "Thane Dist.",
+      "state": "Maharashtra",
+      "aliases": []
+    },
+    {
+      "code": "UDN",
+      "name": "Udhna Jn",
+      "city": "Udhna",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "UVD",
+      "name": "Udvada",
+      "city": "Udvada",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "UBR",
+      "name": "Umbargam Road",
+      "city": "Umbergaon",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "UTD",
+      "name": "Utarsanda",
+      "city": "Utarsanda",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "URN",
+      "name": "Utran",
+      "city": "Utran",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "BRC",
+      "name": "Vadodara Jn",
+      "city": "Vadodara",
+      "state": "India",
+      "aliases": [
+        "baroda",
+        "vadodara"
+      ]
+    },
+    {
+      "code": "ATUL",
+      "name": "Atul",
+      "city": "Valsad",
+      "state": "Gujarat",
+      "aliases": []
+    },
+    {
+      "code": "VRE",
+      "name": "Varediya",
+      "city": "Varediya",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "VRM",
+      "name": "Varnama",
+      "city": "Varnama",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "VTA",
+      "name": "Vatva",
+      "city": "Vatva",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "VK",
+      "name": "Vikhroli",
+      "city": "Vikhroli",
+      "state": "India",
+      "aliases": []
+    },
+    {
+      "code": "VS",
+      "name": "Vishvamitri",
+      "city": "Vishvamitri",
+      "state": "India",
+      "aliases": []
+    }
+  ],
+  "trains": [
+    {
+      "id": "tr-11010",
+      "trainNumber": "11010",
+      "name": "Sinhagad Express",
+      "trainType": "Express",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "06:05",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "PMP",
+          "stopOrder": 1,
+          "arrivalTime": "06:28",
+          "departureTime": "06:31",
+          "dayOffset": 0,
+          "distanceKm": 14,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GRWD",
+          "stopOrder": 2,
+          "arrivalTime": "06:47",
+          "departureTime": "06:47",
+          "dayOffset": 0,
+          "distanceKm": 32,
+          "platform": "3"
+        },
+        {
+          "stationCode": "MVL",
+          "stopOrder": 3,
+          "arrivalTime": "07:08",
+          "departureTime": "07:08",
+          "dayOffset": 0,
+          "distanceKm": 57,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 4,
+          "arrivalTime": "07:13",
+          "departureTime": "07:15",
+          "dayOffset": 0,
+          "distanceKm": 66,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 5,
+          "arrivalTime": "07:58",
+          "departureTime": "08:00",
+          "dayOffset": 0,
+          "distanceKm": 88,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BVS",
+          "stopOrder": 6,
+          "arrivalTime": "08:06",
+          "departureTime": "08:06",
+          "dayOffset": 0,
+          "distanceKm": 96,
+          "platform": "1"
+        },
+        {
+          "stationCode": "ABH",
+          "stopOrder": 7,
+          "arrivalTime": "08:36",
+          "departureTime": "08:36",
+          "dayOffset": 0,
+          "distanceKm": 130,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 8,
+          "arrivalTime": "08:42",
+          "departureTime": "08:47",
+          "dayOffset": 0,
+          "distanceKm": 137,
+          "platform": "3"
+        },
+        {
+          "stationCode": "DI",
+          "stopOrder": 9,
+          "arrivalTime": "08:52",
+          "departureTime": "08:52",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "4"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 10,
+          "arrivalTime": "09:08",
+          "departureTime": "09:08",
+          "dayOffset": 0,
+          "distanceKm": 157,
+          "platform": "5"
+        },
+        {
+          "stationCode": "VK",
+          "stopOrder": 11,
+          "arrivalTime": "09:19",
+          "departureTime": "09:19",
+          "dayOffset": 0,
+          "distanceKm": 167,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 12,
+          "arrivalTime": "09:26",
+          "departureTime": "09:26",
+          "dayOffset": 0,
+          "distanceKm": 174,
+          "platform": "1"
+        },
+        {
+          "stationCode": "SIN",
+          "stopOrder": 13,
+          "arrivalTime": "09:30",
+          "departureTime": "09:30",
+          "dayOffset": 0,
+          "distanceKm": 178,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 14,
+          "arrivalTime": "09:33",
+          "departureTime": "09:35",
+          "dayOffset": 0,
+          "distanceKm": 183,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CHG",
+          "stopOrder": 15,
+          "arrivalTime": "09:43",
+          "departureTime": "09:43",
+          "dayOffset": 0,
+          "distanceKm": 187,
+          "platform": "4"
+        },
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 16,
+          "arrivalTime": "09:55",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12124",
+      "trainNumber": "12124",
+      "name": "Deccan Queen SF Express",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "07:15",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "PMP",
+          "stopOrder": 1,
+          "arrivalTime": "07:27",
+          "departureTime": "07:27",
+          "dayOffset": 0,
+          "distanceKm": 14,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GRWD",
+          "stopOrder": 2,
+          "arrivalTime": "07:41",
+          "departureTime": "07:41",
+          "dayOffset": 0,
+          "distanceKm": 32,
+          "platform": "3"
+        },
+        {
+          "stationCode": "MVL",
+          "stopOrder": 3,
+          "arrivalTime": "08:02",
+          "departureTime": "08:02",
+          "dayOffset": 0,
+          "distanceKm": 57,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 4,
+          "arrivalTime": "08:08",
+          "departureTime": "08:10",
+          "dayOffset": 0,
+          "distanceKm": 66,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 5,
+          "arrivalTime": "08:36",
+          "departureTime": "08:36",
+          "dayOffset": 0,
+          "distanceKm": 88,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BVS",
+          "stopOrder": 6,
+          "arrivalTime": "08:43",
+          "departureTime": "08:43",
+          "dayOffset": 0,
+          "distanceKm": 96,
+          "platform": "1"
+        },
+        {
+          "stationCode": "ABH",
+          "stopOrder": 7,
+          "arrivalTime": "09:15",
+          "departureTime": "09:15",
+          "dayOffset": 0,
+          "distanceKm": 130,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 8,
+          "arrivalTime": "09:21",
+          "departureTime": "09:21",
+          "dayOffset": 0,
+          "distanceKm": 137,
+          "platform": "3"
+        },
+        {
+          "stationCode": "DI",
+          "stopOrder": 9,
+          "arrivalTime": "09:26",
+          "departureTime": "09:26",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "4"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 10,
+          "arrivalTime": "09:41",
+          "departureTime": "09:41",
+          "dayOffset": 0,
+          "distanceKm": 157,
+          "platform": "5"
+        },
+        {
+          "stationCode": "VK",
+          "stopOrder": 11,
+          "arrivalTime": "09:50",
+          "departureTime": "09:50",
+          "dayOffset": 0,
+          "distanceKm": 167,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 12,
+          "arrivalTime": "09:57",
+          "departureTime": "09:57",
+          "dayOffset": 0,
+          "distanceKm": 174,
+          "platform": "1"
+        },
+        {
+          "stationCode": "SIN",
+          "stopOrder": 13,
+          "arrivalTime": "10:00",
+          "departureTime": "10:00",
+          "dayOffset": 0,
+          "distanceKm": 178,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 14,
+          "arrivalTime": "10:03",
+          "departureTime": "10:05",
+          "dayOffset": 0,
+          "distanceKm": 183,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CHG",
+          "stopOrder": 15,
+          "arrivalTime": "10:13",
+          "departureTime": "10:13",
+          "dayOffset": 0,
+          "distanceKm": 187,
+          "platform": "4"
+        },
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 16,
+          "arrivalTime": "10:25",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12126",
+      "trainNumber": "12126",
+      "name": "Pragati Superfast Express",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "07:50",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "PMP",
+          "stopOrder": 1,
+          "arrivalTime": "08:02",
+          "departureTime": "08:02",
+          "dayOffset": 0,
+          "distanceKm": 14,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GRWD",
+          "stopOrder": 2,
+          "arrivalTime": "08:16",
+          "departureTime": "08:16",
+          "dayOffset": 0,
+          "distanceKm": 32,
+          "platform": "3"
+        },
+        {
+          "stationCode": "MVL",
+          "stopOrder": 3,
+          "arrivalTime": "08:37",
+          "departureTime": "08:37",
+          "dayOffset": 0,
+          "distanceKm": 57,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 4,
+          "arrivalTime": "08:43",
+          "departureTime": "08:45",
+          "dayOffset": 0,
+          "distanceKm": 66,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 5,
+          "arrivalTime": "09:13",
+          "departureTime": "09:13",
+          "dayOffset": 0,
+          "distanceKm": 88,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BVS",
+          "stopOrder": 6,
+          "arrivalTime": "09:21",
+          "departureTime": "09:21",
+          "dayOffset": 0,
+          "distanceKm": 96,
+          "platform": "1"
+        },
+        {
+          "stationCode": "ABH",
+          "stopOrder": 7,
+          "arrivalTime": "09:55",
+          "departureTime": "09:55",
+          "dayOffset": 0,
+          "distanceKm": 130,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 8,
+          "arrivalTime": "10:02",
+          "departureTime": "10:02",
+          "dayOffset": 0,
+          "distanceKm": 137,
+          "platform": "3"
+        },
+        {
+          "stationCode": "DI",
+          "stopOrder": 9,
+          "arrivalTime": "10:07",
+          "departureTime": "10:07",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "4"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 10,
+          "arrivalTime": "10:23",
+          "departureTime": "10:23",
+          "dayOffset": 0,
+          "distanceKm": 157,
+          "platform": "5"
+        },
+        {
+          "stationCode": "VK",
+          "stopOrder": 11,
+          "arrivalTime": "10:33",
+          "departureTime": "10:33",
+          "dayOffset": 0,
+          "distanceKm": 167,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 12,
+          "arrivalTime": "10:40",
+          "departureTime": "10:40",
+          "dayOffset": 0,
+          "distanceKm": 174,
+          "platform": "1"
+        },
+        {
+          "stationCode": "SIN",
+          "stopOrder": 13,
+          "arrivalTime": "10:44",
+          "departureTime": "10:44",
+          "dayOffset": 0,
+          "distanceKm": 178,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 14,
+          "arrivalTime": "10:48",
+          "departureTime": "10:50",
+          "dayOffset": 0,
+          "distanceKm": 183,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CHG",
+          "stopOrder": 15,
+          "arrivalTime": "10:58",
+          "departureTime": "10:58",
+          "dayOffset": 0,
+          "distanceKm": 187,
+          "platform": "4"
+        },
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 16,
+          "arrivalTime": "11:10",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12128",
+      "trainNumber": "12128",
+      "name": "Pune-mumbaicst Intercity Express",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "17:55",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "PMP",
+          "stopOrder": 1,
+          "arrivalTime": "18:06",
+          "departureTime": "18:06",
+          "dayOffset": 0,
+          "distanceKm": 14,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GRWD",
+          "stopOrder": 2,
+          "arrivalTime": "18:20",
+          "departureTime": "18:20",
+          "dayOffset": 0,
+          "distanceKm": 32,
+          "platform": "3"
+        },
+        {
+          "stationCode": "MVL",
+          "stopOrder": 3,
+          "arrivalTime": "18:40",
+          "departureTime": "18:40",
+          "dayOffset": 0,
+          "distanceKm": 57,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 4,
+          "arrivalTime": "18:46",
+          "departureTime": "18:48",
+          "dayOffset": 0,
+          "distanceKm": 66,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 5,
+          "arrivalTime": "19:14",
+          "departureTime": "19:14",
+          "dayOffset": 0,
+          "distanceKm": 88,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BVS",
+          "stopOrder": 6,
+          "arrivalTime": "19:21",
+          "departureTime": "19:21",
+          "dayOffset": 0,
+          "distanceKm": 96,
+          "platform": "1"
+        },
+        {
+          "stationCode": "ABH",
+          "stopOrder": 7,
+          "arrivalTime": "19:53",
+          "departureTime": "19:53",
+          "dayOffset": 0,
+          "distanceKm": 130,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 8,
+          "arrivalTime": "19:59",
+          "departureTime": "19:59",
+          "dayOffset": 0,
+          "distanceKm": 137,
+          "platform": "3"
+        },
+        {
+          "stationCode": "DI",
+          "stopOrder": 9,
+          "arrivalTime": "20:04",
+          "departureTime": "20:04",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "4"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 10,
+          "arrivalTime": "20:18",
+          "departureTime": "20:20",
+          "dayOffset": 0,
+          "distanceKm": 157,
+          "platform": "5"
+        },
+        {
+          "stationCode": "VK",
+          "stopOrder": 11,
+          "arrivalTime": "20:27",
+          "departureTime": "20:27",
+          "dayOffset": 0,
+          "distanceKm": 167,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 12,
+          "arrivalTime": "20:32",
+          "departureTime": "20:32",
+          "dayOffset": 0,
+          "distanceKm": 174,
+          "platform": "1"
+        },
+        {
+          "stationCode": "SIN",
+          "stopOrder": 13,
+          "arrivalTime": "20:34",
+          "departureTime": "20:34",
+          "dayOffset": 0,
+          "distanceKm": 178,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 14,
+          "arrivalTime": "20:37",
+          "departureTime": "20:39",
+          "dayOffset": 0,
+          "distanceKm": 183,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CHG",
+          "stopOrder": 15,
+          "arrivalTime": "20:47",
+          "departureTime": "20:47",
+          "dayOffset": 0,
+          "distanceKm": 187,
+          "platform": "4"
+        },
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 16,
+          "arrivalTime": "21:00",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12526",
+      "trainNumber": "12526",
+      "name": "Indrayani SF Express",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "18:35",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "PMP",
+          "stopOrder": 1,
+          "arrivalTime": "18:46",
+          "departureTime": "18:46",
+          "dayOffset": 0,
+          "distanceKm": 14,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GRWD",
+          "stopOrder": 2,
+          "arrivalTime": "18:58",
+          "departureTime": "18:58",
+          "dayOffset": 0,
+          "distanceKm": 32,
+          "platform": "3"
+        },
+        {
+          "stationCode": "MVL",
+          "stopOrder": 3,
+          "arrivalTime": "19:17",
+          "departureTime": "19:17",
+          "dayOffset": 0,
+          "distanceKm": 57,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 4,
+          "arrivalTime": "19:23",
+          "departureTime": "19:25",
+          "dayOffset": 0,
+          "distanceKm": 66,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 5,
+          "arrivalTime": "20:08",
+          "departureTime": "20:10",
+          "dayOffset": 0,
+          "distanceKm": 88,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BVS",
+          "stopOrder": 6,
+          "arrivalTime": "20:16",
+          "departureTime": "20:16",
+          "dayOffset": 0,
+          "distanceKm": 96,
+          "platform": "1"
+        },
+        {
+          "stationCode": "ABH",
+          "stopOrder": 7,
+          "arrivalTime": "20:44",
+          "departureTime": "20:44",
+          "dayOffset": 0,
+          "distanceKm": 130,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 8,
+          "arrivalTime": "20:50",
+          "departureTime": "20:52",
+          "dayOffset": 0,
+          "distanceKm": 137,
+          "platform": "3"
+        },
+        {
+          "stationCode": "DI",
+          "stopOrder": 9,
+          "arrivalTime": "20:56",
+          "departureTime": "20:56",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "4"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 10,
+          "arrivalTime": "21:08",
+          "departureTime": "21:10",
+          "dayOffset": 0,
+          "distanceKm": 157,
+          "platform": "5"
+        },
+        {
+          "stationCode": "VK",
+          "stopOrder": 11,
+          "arrivalTime": "21:20",
+          "departureTime": "21:20",
+          "dayOffset": 0,
+          "distanceKm": 167,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 12,
+          "arrivalTime": "21:26",
+          "departureTime": "21:26",
+          "dayOffset": 0,
+          "distanceKm": 174,
+          "platform": "1"
+        },
+        {
+          "stationCode": "SIN",
+          "stopOrder": 13,
+          "arrivalTime": "21:29",
+          "departureTime": "21:29",
+          "dayOffset": 0,
+          "distanceKm": 178,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 14,
+          "arrivalTime": "21:33",
+          "departureTime": "21:35",
+          "dayOffset": 0,
+          "distanceKm": 183,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CHG",
+          "stopOrder": 15,
+          "arrivalTime": "21:43",
+          "departureTime": "21:43",
+          "dayOffset": 0,
+          "distanceKm": 187,
+          "platform": "4"
+        },
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 16,
+          "arrivalTime": "21:55",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-11007",
+      "trainNumber": "11007",
+      "name": "Deccan Express",
+      "trainType": "Express",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "07:10",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "CRD",
+          "stopOrder": 1,
+          "arrivalTime": "07:18",
+          "departureTime": "07:18",
+          "dayOffset": 0,
+          "distanceKm": 6,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 2,
+          "arrivalTime": "07:23",
+          "departureTime": "07:25",
+          "dayOffset": 0,
+          "distanceKm": 9,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CLA",
+          "stopOrder": 3,
+          "arrivalTime": "07:31",
+          "departureTime": "07:31",
+          "dayOffset": 0,
+          "distanceKm": 17,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 4,
+          "arrivalTime": "07:32",
+          "departureTime": "07:32",
+          "dayOffset": 0,
+          "distanceKm": 18,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJMG",
+          "stopOrder": 5,
+          "arrivalTime": "07:40",
+          "departureTime": "07:40",
+          "dayOffset": 0,
+          "distanceKm": 27,
+          "platform": "6"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 6,
+          "arrivalTime": "07:48",
+          "departureTime": "07:50",
+          "dayOffset": 0,
+          "distanceKm": 36,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KLVA",
+          "stopOrder": 7,
+          "arrivalTime": "07:52",
+          "departureTime": "07:52",
+          "dayOffset": 0,
+          "distanceKm": 38,
+          "platform": "2"
+        },
+        {
+          "stationCode": "THK",
+          "stopOrder": 8,
+          "arrivalTime": "08:05",
+          "departureTime": "08:05",
+          "dayOffset": 0,
+          "distanceKm": 51,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 9,
+          "arrivalTime": "08:08",
+          "departureTime": "08:10",
+          "dayOffset": 0,
+          "distanceKm": 55,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BUD",
+          "stopOrder": 10,
+          "arrivalTime": "08:22",
+          "departureTime": "08:22",
+          "dayOffset": 0,
+          "distanceKm": 70,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 11,
+          "arrivalTime": "08:58",
+          "departureTime": "09:00",
+          "dayOffset": 0,
+          "distanceKm": 103,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 12,
+          "arrivalTime": "09:48",
+          "departureTime": "09:50",
+          "dayOffset": 0,
+          "distanceKm": 126,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KMST",
+          "stopOrder": 13,
+          "arrivalTime": "10:02",
+          "departureTime": "10:02",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BGW",
+          "stopOrder": 14,
+          "arrivalTime": "10:21",
+          "departureTime": "10:21",
+          "dayOffset": 0,
+          "distanceKm": 163,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KSWD",
+          "stopOrder": 15,
+          "arrivalTime": "10:36",
+          "departureTime": "10:36",
+          "dayOffset": 0,
+          "distanceKm": 181,
+          "platform": "4"
+        },
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 16,
+          "arrivalTime": "11:10",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-11009",
+      "trainNumber": "11009",
+      "name": "Sinhagad Express",
+      "trainType": "Express",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "14:30",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "CRD",
+          "stopOrder": 1,
+          "arrivalTime": "14:38",
+          "departureTime": "14:38",
+          "dayOffset": 0,
+          "distanceKm": 6,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 2,
+          "arrivalTime": "14:43",
+          "departureTime": "14:45",
+          "dayOffset": 0,
+          "distanceKm": 9,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CLA",
+          "stopOrder": 3,
+          "arrivalTime": "14:51",
+          "departureTime": "14:51",
+          "dayOffset": 0,
+          "distanceKm": 17,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 4,
+          "arrivalTime": "14:52",
+          "departureTime": "14:52",
+          "dayOffset": 0,
+          "distanceKm": 18,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJMG",
+          "stopOrder": 5,
+          "arrivalTime": "15:00",
+          "departureTime": "15:00",
+          "dayOffset": 0,
+          "distanceKm": 27,
+          "platform": "6"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 6,
+          "arrivalTime": "15:08",
+          "departureTime": "15:10",
+          "dayOffset": 0,
+          "distanceKm": 36,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KLVA",
+          "stopOrder": 7,
+          "arrivalTime": "15:12",
+          "departureTime": "15:12",
+          "dayOffset": 0,
+          "distanceKm": 38,
+          "platform": "2"
+        },
+        {
+          "stationCode": "THK",
+          "stopOrder": 8,
+          "arrivalTime": "15:25",
+          "departureTime": "15:25",
+          "dayOffset": 0,
+          "distanceKm": 51,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 9,
+          "arrivalTime": "15:28",
+          "departureTime": "15:30",
+          "dayOffset": 0,
+          "distanceKm": 55,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BUD",
+          "stopOrder": 10,
+          "arrivalTime": "15:42",
+          "departureTime": "15:42",
+          "dayOffset": 0,
+          "distanceKm": 70,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 11,
+          "arrivalTime": "16:08",
+          "departureTime": "16:10",
+          "dayOffset": 0,
+          "distanceKm": 103,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 12,
+          "arrivalTime": "17:08",
+          "departureTime": "17:10",
+          "dayOffset": 0,
+          "distanceKm": 126,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KMST",
+          "stopOrder": 13,
+          "arrivalTime": "17:22",
+          "departureTime": "17:22",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BGW",
+          "stopOrder": 14,
+          "arrivalTime": "17:36",
+          "departureTime": "17:36",
+          "dayOffset": 0,
+          "distanceKm": 163,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KSWD",
+          "stopOrder": 15,
+          "arrivalTime": "17:55",
+          "departureTime": "17:55",
+          "dayOffset": 0,
+          "distanceKm": 181,
+          "platform": "4"
+        },
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 16,
+          "arrivalTime": "18:40",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12123",
+      "trainNumber": "12123",
+      "name": "Deccan Queen SF Express",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "17:10",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "CRD",
+          "stopOrder": 1,
+          "arrivalTime": "17:15",
+          "departureTime": "17:15",
+          "dayOffset": 0,
+          "distanceKm": 6,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 2,
+          "arrivalTime": "17:17",
+          "departureTime": "17:17",
+          "dayOffset": 0,
+          "distanceKm": 9,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CLA",
+          "stopOrder": 3,
+          "arrivalTime": "17:23",
+          "departureTime": "17:23",
+          "dayOffset": 0,
+          "distanceKm": 17,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 4,
+          "arrivalTime": "17:24",
+          "departureTime": "17:24",
+          "dayOffset": 0,
+          "distanceKm": 18,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJMG",
+          "stopOrder": 5,
+          "arrivalTime": "17:31",
+          "departureTime": "17:31",
+          "dayOffset": 0,
+          "distanceKm": 27,
+          "platform": "6"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 6,
+          "arrivalTime": "17:38",
+          "departureTime": "17:38",
+          "dayOffset": 0,
+          "distanceKm": 36,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KLVA",
+          "stopOrder": 7,
+          "arrivalTime": "17:40",
+          "departureTime": "17:40",
+          "dayOffset": 0,
+          "distanceKm": 38,
+          "platform": "2"
+        },
+        {
+          "stationCode": "THK",
+          "stopOrder": 8,
+          "arrivalTime": "17:51",
+          "departureTime": "17:51",
+          "dayOffset": 0,
+          "distanceKm": 51,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 9,
+          "arrivalTime": "17:55",
+          "departureTime": "17:55",
+          "dayOffset": 0,
+          "distanceKm": 55,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BUD",
+          "stopOrder": 10,
+          "arrivalTime": "18:07",
+          "departureTime": "18:07",
+          "dayOffset": 0,
+          "distanceKm": 70,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 11,
+          "arrivalTime": "18:33",
+          "departureTime": "18:35",
+          "dayOffset": 0,
+          "distanceKm": 103,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 12,
+          "arrivalTime": "19:18",
+          "departureTime": "19:20",
+          "dayOffset": 0,
+          "distanceKm": 126,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KMST",
+          "stopOrder": 13,
+          "arrivalTime": "19:32",
+          "departureTime": "19:32",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BGW",
+          "stopOrder": 14,
+          "arrivalTime": "19:48",
+          "departureTime": "19:48",
+          "dayOffset": 0,
+          "distanceKm": 163,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KSWD",
+          "stopOrder": 15,
+          "arrivalTime": "20:00",
+          "departureTime": "20:00",
+          "dayOffset": 0,
+          "distanceKm": 181,
+          "platform": "4"
+        },
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 16,
+          "arrivalTime": "20:25",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12125",
+      "trainNumber": "12125",
+      "name": "Pragati Superfast Express",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "16:25",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "CRD",
+          "stopOrder": 1,
+          "arrivalTime": "16:33",
+          "departureTime": "16:33",
+          "dayOffset": 0,
+          "distanceKm": 6,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 2,
+          "arrivalTime": "16:37",
+          "departureTime": "16:39",
+          "dayOffset": 0,
+          "distanceKm": 9,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CLA",
+          "stopOrder": 3,
+          "arrivalTime": "16:44",
+          "departureTime": "16:44",
+          "dayOffset": 0,
+          "distanceKm": 17,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 4,
+          "arrivalTime": "16:45",
+          "departureTime": "16:45",
+          "dayOffset": 0,
+          "distanceKm": 18,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJMG",
+          "stopOrder": 5,
+          "arrivalTime": "16:52",
+          "departureTime": "16:52",
+          "dayOffset": 0,
+          "distanceKm": 27,
+          "platform": "6"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 6,
+          "arrivalTime": "16:59",
+          "departureTime": "16:59",
+          "dayOffset": 0,
+          "distanceKm": 36,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KLVA",
+          "stopOrder": 7,
+          "arrivalTime": "17:01",
+          "departureTime": "17:01",
+          "dayOffset": 0,
+          "distanceKm": 38,
+          "platform": "2"
+        },
+        {
+          "stationCode": "THK",
+          "stopOrder": 8,
+          "arrivalTime": "17:13",
+          "departureTime": "17:13",
+          "dayOffset": 0,
+          "distanceKm": 51,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 9,
+          "arrivalTime": "17:16",
+          "departureTime": "17:16",
+          "dayOffset": 0,
+          "distanceKm": 55,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BUD",
+          "stopOrder": 10,
+          "arrivalTime": "17:27",
+          "departureTime": "17:27",
+          "dayOffset": 0,
+          "distanceKm": 70,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 11,
+          "arrivalTime": "17:53",
+          "departureTime": "17:55",
+          "dayOffset": 0,
+          "distanceKm": 103,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 12,
+          "arrivalTime": "18:40",
+          "departureTime": "18:42",
+          "dayOffset": 0,
+          "distanceKm": 126,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KMST",
+          "stopOrder": 13,
+          "arrivalTime": "18:56",
+          "departureTime": "18:56",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BGW",
+          "stopOrder": 14,
+          "arrivalTime": "19:13",
+          "departureTime": "19:13",
+          "dayOffset": 0,
+          "distanceKm": 163,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KSWD",
+          "stopOrder": 15,
+          "arrivalTime": "19:28",
+          "departureTime": "19:28",
+          "dayOffset": 0,
+          "distanceKm": 181,
+          "platform": "4"
+        },
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 16,
+          "arrivalTime": "19:53",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12127",
+      "trainNumber": "12127",
+      "name": "Mumbaicst-pune SF Intercity",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "CSTM",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "06:45",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "CRD",
+          "stopOrder": 1,
+          "arrivalTime": "06:52",
+          "departureTime": "06:52",
+          "dayOffset": 0,
+          "distanceKm": 6,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DR",
+          "stopOrder": 2,
+          "arrivalTime": "06:56",
+          "departureTime": "06:58",
+          "dayOffset": 0,
+          "distanceKm": 9,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CLA",
+          "stopOrder": 3,
+          "arrivalTime": "07:03",
+          "departureTime": "07:03",
+          "dayOffset": 0,
+          "distanceKm": 17,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LTT",
+          "stopOrder": 4,
+          "arrivalTime": "07:03",
+          "departureTime": "07:03",
+          "dayOffset": 0,
+          "distanceKm": 18,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJMG",
+          "stopOrder": 5,
+          "arrivalTime": "07:09",
+          "departureTime": "07:09",
+          "dayOffset": 0,
+          "distanceKm": 27,
+          "platform": "6"
+        },
+        {
+          "stationCode": "TNA",
+          "stopOrder": 6,
+          "arrivalTime": "07:15",
+          "departureTime": "07:17",
+          "dayOffset": 0,
+          "distanceKm": 36,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KLVA",
+          "stopOrder": 7,
+          "arrivalTime": "07:20",
+          "departureTime": "07:20",
+          "dayOffset": 0,
+          "distanceKm": 38,
+          "platform": "2"
+        },
+        {
+          "stationCode": "THK",
+          "stopOrder": 8,
+          "arrivalTime": "07:34",
+          "departureTime": "07:34",
+          "dayOffset": 0,
+          "distanceKm": 51,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 9,
+          "arrivalTime": "07:37",
+          "departureTime": "07:37",
+          "dayOffset": 0,
+          "distanceKm": 55,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BUD",
+          "stopOrder": 10,
+          "arrivalTime": "07:52",
+          "departureTime": "07:52",
+          "dayOffset": 0,
+          "distanceKm": 70,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 11,
+          "arrivalTime": "08:24",
+          "departureTime": "08:24",
+          "dayOffset": 0,
+          "distanceKm": 103,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 12,
+          "arrivalTime": "08:50",
+          "departureTime": "08:52",
+          "dayOffset": 0,
+          "distanceKm": 126,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KMST",
+          "stopOrder": 13,
+          "arrivalTime": "09:07",
+          "departureTime": "09:07",
+          "dayOffset": 0,
+          "distanceKm": 143,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BGW",
+          "stopOrder": 14,
+          "arrivalTime": "09:26",
+          "departureTime": "09:26",
+          "dayOffset": 0,
+          "distanceKm": 163,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KSWD",
+          "stopOrder": 15,
+          "arrivalTime": "09:41",
+          "departureTime": "09:41",
+          "dayOffset": 0,
+          "distanceKm": 181,
+          "platform": "4"
+        },
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 16,
+          "arrivalTime": "09:52",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 192,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12263",
+      "trainNumber": "12263",
+      "name": "Pune - Hazrat Nizamuddin AC Duronto Express",
+      "trainType": "Premium Sample",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "11:10",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 1,
+          "arrivalTime": "12:01",
+          "departureTime": "12:01",
+          "dayOffset": 0,
+          "distanceKm": 60,
+          "platform": "2"
+        },
+        {
+          "stationCode": "PDI",
+          "stopOrder": 2,
+          "arrivalTime": "12:21",
+          "departureTime": "12:21",
+          "dayOffset": 0,
+          "distanceKm": 80,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 3,
+          "arrivalTime": "12:23",
+          "departureTime": "12:23",
+          "dayOffset": 0,
+          "distanceKm": 83,
+          "platform": "4"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 4,
+          "arrivalTime": "13:00",
+          "departureTime": "13:00",
+          "dayOffset": 0,
+          "distanceKm": 128,
+          "platform": "5"
+        },
+        {
+          "stationCode": "BSR",
+          "stopOrder": 5,
+          "arrivalTime": "13:36",
+          "departureTime": "13:36",
+          "dayOffset": 0,
+          "distanceKm": 167,
+          "platform": "6"
+        },
+        {
+          "stationCode": "UVD",
+          "stopOrder": 6,
+          "arrivalTime": "15:21",
+          "departureTime": "15:21",
+          "dayOffset": 0,
+          "distanceKm": 300,
+          "platform": "1"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 7,
+          "arrivalTime": "16:29",
+          "departureTime": "16:29",
+          "dayOffset": 0,
+          "distanceKm": 392,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GTX",
+          "stopOrder": 8,
+          "arrivalTime": "16:38",
+          "departureTime": "16:38",
+          "dayOffset": 0,
+          "distanceKm": 403,
+          "platform": "3"
+        },
+        {
+          "stationCode": "VRM",
+          "stopOrder": 9,
+          "arrivalTime": "18:01",
+          "departureTime": "18:01",
+          "dayOffset": 0,
+          "distanceKm": 517,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 10,
+          "arrivalTime": "18:13",
+          "departureTime": "18:13",
+          "dayOffset": 0,
+          "distanceKm": 533,
+          "platform": "5"
+        },
+        {
+          "stationCode": "LMK",
+          "stopOrder": 11,
+          "arrivalTime": "19:44",
+          "departureTime": "19:44",
+          "dayOffset": 0,
+          "distanceKm": 644,
+          "platform": "6"
+        },
+        {
+          "stationCode": "RTM",
+          "stopOrder": 12,
+          "arrivalTime": "21:40",
+          "departureTime": "21:40",
+          "dayOffset": 0,
+          "distanceKm": 779,
+          "platform": "1"
+        },
+        {
+          "stationCode": "BWM",
+          "stopOrder": 13,
+          "arrivalTime": "23:53",
+          "departureTime": "23:53",
+          "dayOffset": 0,
+          "distanceKm": 938,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KOTA",
+          "stopOrder": 14,
+          "arrivalTime": "01:14",
+          "departureTime": "01:14",
+          "dayOffset": 1,
+          "distanceKm": 1036,
+          "platform": "3"
+        },
+        {
+          "stationCode": "LBN",
+          "stopOrder": 15,
+          "arrivalTime": "01:56",
+          "departureTime": "01:56",
+          "dayOffset": 1,
+          "distanceKm": 1092,
+          "platform": "4"
+        },
+        {
+          "stationCode": "HAN",
+          "stopOrder": 16,
+          "arrivalTime": "04:07",
+          "departureTime": "04:07",
+          "dayOffset": 1,
+          "distanceKm": 1263,
+          "platform": "5"
+        },
+        {
+          "stationCode": "MTJ",
+          "stopOrder": 17,
+          "arrivalTime": "05:33",
+          "departureTime": "05:33",
+          "dayOffset": 1,
+          "distanceKm": 1376,
+          "platform": "6"
+        },
+        {
+          "stationCode": "AJH",
+          "stopOrder": 18,
+          "arrivalTime": "05:50",
+          "departureTime": "05:50",
+          "dayOffset": 1,
+          "distanceKm": 1399,
+          "platform": "1"
+        },
+        {
+          "stationCode": "NZM",
+          "stopOrder": 19,
+          "arrivalTime": "07:15",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 1520,
+          "platform": "2"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        },
+        {
+          "coachCode": "H1",
+          "classCode": "1A",
+          "seatCount": 12
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12264",
+      "trainNumber": "12264",
+      "name": "Hazrat Nizamuddin-pune AC Duronto Express",
+      "trainType": "Premium Sample",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "NZM",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "11:00",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "MTJ",
+          "stopOrder": 1,
+          "arrivalTime": "12:47",
+          "departureTime": "12:47",
+          "dayOffset": 0,
+          "distanceKm": 141,
+          "platform": "2"
+        },
+        {
+          "stationCode": "CRG",
+          "stopOrder": 2,
+          "arrivalTime": "12:55",
+          "departureTime": "12:55",
+          "dayOffset": 0,
+          "distanceKm": 153,
+          "platform": "3"
+        },
+        {
+          "stationCode": "GGC",
+          "stopOrder": 3,
+          "arrivalTime": "14:48",
+          "departureTime": "14:48",
+          "dayOffset": 0,
+          "distanceKm": 301,
+          "platform": "4"
+        },
+        {
+          "stationCode": "GQL",
+          "stopOrder": 4,
+          "arrivalTime": "17:01",
+          "departureTime": "17:01",
+          "dayOffset": 0,
+          "distanceKm": 473,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KOTA",
+          "stopOrder": 5,
+          "arrivalTime": "17:05",
+          "departureTime": "17:05",
+          "dayOffset": 0,
+          "distanceKm": 479,
+          "platform": "6"
+        },
+        {
+          "stationCode": "NKH",
+          "stopOrder": 6,
+          "arrivalTime": "19:07",
+          "departureTime": "19:07",
+          "dayOffset": 0,
+          "distanceKm": 627,
+          "platform": "1"
+        },
+        {
+          "stationCode": "RTM",
+          "stopOrder": 7,
+          "arrivalTime": "20:37",
+          "departureTime": "20:37",
+          "dayOffset": 0,
+          "distanceKm": 732,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BMI",
+          "stopOrder": 8,
+          "arrivalTime": "21:13",
+          "departureTime": "21:13",
+          "dayOffset": 0,
+          "distanceKm": 776,
+          "platform": "3"
+        },
+        {
+          "stationCode": "GDA",
+          "stopOrder": 9,
+          "arrivalTime": "23:04",
+          "departureTime": "23:04",
+          "dayOffset": 0,
+          "distanceKm": 911,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 10,
+          "arrivalTime": "00:03",
+          "departureTime": "00:03",
+          "dayOffset": 1,
+          "distanceKm": 984,
+          "platform": "5"
+        },
+        {
+          "stationCode": "LKD",
+          "stopOrder": 11,
+          "arrivalTime": "00:33",
+          "departureTime": "00:33",
+          "dayOffset": 1,
+          "distanceKm": 1024,
+          "platform": "6"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 12,
+          "arrivalTime": "01:47",
+          "departureTime": "01:47",
+          "dayOffset": 1,
+          "distanceKm": 1123,
+          "platform": "1"
+        },
+        {
+          "stationCode": "BHET",
+          "stopOrder": 13,
+          "arrivalTime": "01:54",
+          "departureTime": "01:54",
+          "dayOffset": 1,
+          "distanceKm": 1133,
+          "platform": "2"
+        },
+        {
+          "stationCode": "UBR",
+          "stopOrder": 14,
+          "arrivalTime": "03:25",
+          "departureTime": "03:25",
+          "dayOffset": 1,
+          "distanceKm": 1252,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KOPR",
+          "stopOrder": 15,
+          "arrivalTime": "05:06",
+          "departureTime": "05:06",
+          "dayOffset": 1,
+          "distanceKm": 1370,
+          "platform": "4"
+        },
+        {
+          "stationCode": "KYN",
+          "stopOrder": 16,
+          "arrivalTime": "05:14",
+          "departureTime": "05:14",
+          "dayOffset": 1,
+          "distanceKm": 1377,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KJT",
+          "stopOrder": 17,
+          "arrivalTime": "05:51",
+          "departureTime": "05:51",
+          "dayOffset": 1,
+          "distanceKm": 1422,
+          "platform": "6"
+        },
+        {
+          "stationCode": "LNL",
+          "stopOrder": 18,
+          "arrivalTime": "06:13",
+          "departureTime": "06:13",
+          "dayOffset": 1,
+          "distanceKm": 1444,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KNHE",
+          "stopOrder": 19,
+          "arrivalTime": "06:29",
+          "departureTime": "06:29",
+          "dayOffset": 1,
+          "distanceKm": 1465,
+          "platform": "2"
+        },
+        {
+          "stationCode": "PUNE",
+          "stopOrder": 20,
+          "arrivalTime": "07:00",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 1508,
+          "platform": "3"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        },
+        {
+          "coachCode": "H1",
+          "classCode": "1A",
+          "seatCount": 12
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12907",
+      "trainNumber": "12907",
+      "name": "Maharashtra Sampark Kranti Express",
+      "trainType": "Express",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "16:50",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "VR",
+          "stopOrder": 1,
+          "arrivalTime": "17:47",
+          "departureTime": "17:47",
+          "dayOffset": 0,
+          "distanceKm": 47,
+          "platform": "2"
+        },
+        {
+          "stationCode": "UVD",
+          "stopOrder": 2,
+          "arrivalTime": "19:37",
+          "departureTime": "19:37",
+          "dayOffset": 0,
+          "distanceKm": 167,
+          "platform": "3"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 3,
+          "arrivalTime": "20:54",
+          "departureTime": "20:54",
+          "dayOffset": 0,
+          "distanceKm": 256,
+          "platform": "4"
+        },
+        {
+          "stationCode": "URN",
+          "stopOrder": 4,
+          "arrivalTime": "20:58",
+          "departureTime": "20:58",
+          "dayOffset": 0,
+          "distanceKm": 259,
+          "platform": "5"
+        },
+        {
+          "stationCode": "MYGL",
+          "stopOrder": 5,
+          "arrivalTime": "22:24",
+          "departureTime": "22:24",
+          "dayOffset": 0,
+          "distanceKm": 360,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 6,
+          "arrivalTime": "22:47",
+          "departureTime": "23:05",
+          "dayOffset": 0,
+          "distanceKm": 392,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KRSA",
+          "stopOrder": 7,
+          "arrivalTime": "23:59",
+          "departureTime": "23:59",
+          "dayOffset": 0,
+          "distanceKm": 454,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BJG",
+          "stopOrder": 8,
+          "arrivalTime": "01:50",
+          "departureTime": "01:50",
+          "dayOffset": 1,
+          "distanceKm": 585,
+          "platform": "3"
+        },
+        {
+          "stationCode": "RTM",
+          "stopOrder": 9,
+          "arrivalTime": "02:45",
+          "departureTime": "02:45",
+          "dayOffset": 1,
+          "distanceKm": 637,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LNR",
+          "stopOrder": 10,
+          "arrivalTime": "03:44",
+          "departureTime": "03:44",
+          "dayOffset": 1,
+          "distanceKm": 700,
+          "platform": "5"
+        },
+        {
+          "stationCode": "DARA",
+          "stopOrder": 11,
+          "arrivalTime": "05:52",
+          "departureTime": "05:52",
+          "dayOffset": 1,
+          "distanceKm": 849,
+          "platform": "6"
+        },
+        {
+          "stationCode": "KOTA",
+          "stopOrder": 12,
+          "arrivalTime": "06:30",
+          "departureTime": "06:40",
+          "dayOffset": 1,
+          "distanceKm": 898,
+          "platform": "1"
+        },
+        {
+          "stationCode": "RWJ",
+          "stopOrder": 13,
+          "arrivalTime": "08:07",
+          "departureTime": "08:07",
+          "dayOffset": 1,
+          "distanceKm": 989,
+          "platform": "2"
+        },
+        {
+          "stationCode": "FSP",
+          "stopOrder": 14,
+          "arrivalTime": "10:15",
+          "departureTime": "10:15",
+          "dayOffset": 1,
+          "distanceKm": 1131,
+          "platform": "3"
+        },
+        {
+          "stationCode": "MTJ",
+          "stopOrder": 15,
+          "arrivalTime": "11:45",
+          "departureTime": "11:45",
+          "dayOffset": 1,
+          "distanceKm": 1227,
+          "platform": "4"
+        },
+        {
+          "stationCode": "AJH",
+          "stopOrder": 16,
+          "arrivalTime": "12:05",
+          "departureTime": "12:05",
+          "dayOffset": 1,
+          "distanceKm": 1249,
+          "platform": "5"
+        },
+        {
+          "stationCode": "NZM",
+          "stopOrder": 17,
+          "arrivalTime": "13:45",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 1366,
+          "platform": "6"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "S1",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "S2",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12953",
+      "trainNumber": "12953",
+      "name": "Mumbaicentral-h Nizamuddin August Kranti Rajdhani Express",
+      "trainType": "Premium Sample",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "BCT",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "17:40",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "DDR",
+          "stopOrder": 1,
+          "arrivalTime": "17:47",
+          "departureTime": "17:47",
+          "dayOffset": 0,
+          "distanceKm": 6,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 2,
+          "arrivalTime": "17:53",
+          "departureTime": "17:53",
+          "dayOffset": 0,
+          "distanceKm": 11,
+          "platform": "3"
+        },
+        {
+          "stationCode": "BVI",
+          "stopOrder": 3,
+          "arrivalTime": "18:17",
+          "departureTime": "18:19",
+          "dayOffset": 0,
+          "distanceKm": 31,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BRRD",
+          "stopOrder": 4,
+          "arrivalTime": "19:26",
+          "departureTime": "19:26",
+          "dayOffset": 0,
+          "distanceKm": 137,
+          "platform": "5"
+        },
+        {
+          "stationCode": "MRL",
+          "stopOrder": 5,
+          "arrivalTime": "20:44",
+          "departureTime": "20:44",
+          "dayOffset": 0,
+          "distanceKm": 244,
+          "platform": "6"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 6,
+          "arrivalTime": "20:59",
+          "departureTime": "21:04",
+          "dayOffset": 0,
+          "distanceKm": 267,
+          "platform": "1"
+        },
+        {
+          "stationCode": "NIU",
+          "stopOrder": 7,
+          "arrivalTime": "21:54",
+          "departureTime": "21:54",
+          "dayOffset": 0,
+          "distanceKm": 340,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 8,
+          "arrivalTime": "22:36",
+          "departureTime": "22:52",
+          "dayOffset": 0,
+          "distanceKm": 402,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CPN",
+          "stopOrder": 9,
+          "arrivalTime": "23:22",
+          "departureTime": "23:22",
+          "dayOffset": 0,
+          "distanceKm": 438,
+          "platform": "4"
+        },
+        {
+          "stationCode": "MGN",
+          "stopOrder": 10,
+          "arrivalTime": "01:14",
+          "departureTime": "01:14",
+          "dayOffset": 1,
+          "distanceKm": 570,
+          "platform": "5"
+        },
+        {
+          "stationCode": "RTM",
+          "stopOrder": 11,
+          "arrivalTime": "02:20",
+          "departureTime": "02:22",
+          "dayOffset": 1,
+          "distanceKm": 645,
+          "platform": "6"
+        },
+        {
+          "stationCode": "MEP",
+          "stopOrder": 12,
+          "arrivalTime": "03:21",
+          "departureTime": "03:21",
+          "dayOffset": 1,
+          "distanceKm": 701,
+          "platform": "1"
+        },
+        {
+          "stationCode": "DARA",
+          "stopOrder": 13,
+          "arrivalTime": "04:49",
+          "departureTime": "04:49",
+          "dayOffset": 1,
+          "distanceKm": 860,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KOTA",
+          "stopOrder": 14,
+          "arrivalTime": "05:15",
+          "departureTime": "05:25",
+          "dayOffset": 1,
+          "distanceKm": 908,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KTA",
+          "stopOrder": 15,
+          "arrivalTime": "06:22",
+          "departureTime": "06:22",
+          "dayOffset": 1,
+          "distanceKm": 1007,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BXN",
+          "stopOrder": 16,
+          "arrivalTime": "08:07",
+          "departureTime": "08:07",
+          "dayOffset": 1,
+          "distanceKm": 1159,
+          "platform": "5"
+        },
+        {
+          "stationCode": "MTJ",
+          "stopOrder": 17,
+          "arrivalTime": "09:00",
+          "departureTime": "09:02",
+          "dayOffset": 1,
+          "distanceKm": 1237,
+          "platform": "6"
+        },
+        {
+          "stationCode": "HDL",
+          "stopOrder": 18,
+          "arrivalTime": "09:48",
+          "departureTime": "09:48",
+          "dayOffset": 1,
+          "distanceKm": 1293,
+          "platform": "1"
+        },
+        {
+          "stationCode": "NZM",
+          "stopOrder": 19,
+          "arrivalTime": "10:55",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 1377,
+          "platform": "2"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        },
+        {
+          "coachCode": "H1",
+          "classCode": "1A",
+          "seatCount": 12
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12951",
+      "trainNumber": "12951",
+      "name": "Mumbai Central-new Delhi Rajdhani Express",
+      "trainType": "Premium Sample",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "BCT",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "16:40",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "DDR",
+          "stopOrder": 1,
+          "arrivalTime": "16:44",
+          "departureTime": "16:44",
+          "dayOffset": 0,
+          "distanceKm": 6,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 2,
+          "arrivalTime": "16:47",
+          "departureTime": "16:47",
+          "dayOffset": 0,
+          "distanceKm": 11,
+          "platform": "3"
+        },
+        {
+          "stationCode": "BVI",
+          "stopOrder": 3,
+          "arrivalTime": "17:00",
+          "departureTime": "17:00",
+          "dayOffset": 0,
+          "distanceKm": 31,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BRRD",
+          "stopOrder": 4,
+          "arrivalTime": "18:12",
+          "departureTime": "18:12",
+          "dayOffset": 0,
+          "distanceKm": 137,
+          "platform": "5"
+        },
+        {
+          "stationCode": "MRL",
+          "stopOrder": 5,
+          "arrivalTime": "19:24",
+          "departureTime": "19:24",
+          "dayOffset": 0,
+          "distanceKm": 244,
+          "platform": "6"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 6,
+          "arrivalTime": "19:37",
+          "departureTime": "19:40",
+          "dayOffset": 0,
+          "distanceKm": 266,
+          "platform": "1"
+        },
+        {
+          "stationCode": "NIU",
+          "stopOrder": 7,
+          "arrivalTime": "20:28",
+          "departureTime": "20:28",
+          "dayOffset": 0,
+          "distanceKm": 340,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 8,
+          "arrivalTime": "21:06",
+          "departureTime": "21:22",
+          "dayOffset": 0,
+          "distanceKm": 402,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CPN",
+          "stopOrder": 9,
+          "arrivalTime": "21:51",
+          "departureTime": "21:51",
+          "dayOffset": 0,
+          "distanceKm": 438,
+          "platform": "4"
+        },
+        {
+          "stationCode": "MGN",
+          "stopOrder": 10,
+          "arrivalTime": "23:39",
+          "departureTime": "23:39",
+          "dayOffset": 0,
+          "distanceKm": 570,
+          "platform": "5"
+        },
+        {
+          "stationCode": "RTM",
+          "stopOrder": 11,
+          "arrivalTime": "00:40",
+          "departureTime": "00:43",
+          "dayOffset": 1,
+          "distanceKm": 645,
+          "platform": "6"
+        },
+        {
+          "stationCode": "MEP",
+          "stopOrder": 12,
+          "arrivalTime": "01:18",
+          "departureTime": "01:18",
+          "dayOffset": 1,
+          "distanceKm": 701,
+          "platform": "1"
+        },
+        {
+          "stationCode": "DARA",
+          "stopOrder": 13,
+          "arrivalTime": "02:53",
+          "departureTime": "02:53",
+          "dayOffset": 1,
+          "distanceKm": 860,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KOTA",
+          "stopOrder": 14,
+          "arrivalTime": "03:20",
+          "departureTime": "03:30",
+          "dayOffset": 1,
+          "distanceKm": 908,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KTA",
+          "stopOrder": 15,
+          "arrivalTime": "04:36",
+          "departureTime": "04:36",
+          "dayOffset": 1,
+          "distanceKm": 1007,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BXN",
+          "stopOrder": 16,
+          "arrivalTime": "06:13",
+          "departureTime": "06:13",
+          "dayOffset": 1,
+          "distanceKm": 1159,
+          "platform": "5"
+        },
+        {
+          "stationCode": "MTJ",
+          "stopOrder": 17,
+          "arrivalTime": "07:02",
+          "departureTime": "07:02",
+          "dayOffset": 1,
+          "distanceKm": 1236,
+          "platform": "6"
+        },
+        {
+          "stationCode": "HDL",
+          "stopOrder": 18,
+          "arrivalTime": "07:37",
+          "departureTime": "07:37",
+          "dayOffset": 1,
+          "distanceKm": 1293,
+          "platform": "1"
+        },
+        {
+          "stationCode": "NZM",
+          "stopOrder": 19,
+          "arrivalTime": "08:29",
+          "departureTime": "08:29",
+          "dayOffset": 1,
+          "distanceKm": 1377,
+          "platform": "2"
+        },
+        {
+          "stationCode": "NDLS",
+          "stopOrder": 20,
+          "arrivalTime": "08:30",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 1384,
+          "platform": "3"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        },
+        {
+          "coachCode": "H1",
+          "classCode": "1A",
+          "seatCount": 12
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12908",
+      "trainNumber": "12908",
+      "name": "Maharashtra Sampark Kranti Express",
+      "trainType": "Express",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "NZM",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "21:35",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "MTJ",
+          "stopOrder": 1,
+          "arrivalTime": "23:11",
+          "departureTime": "23:11",
+          "dayOffset": 0,
+          "distanceKm": 139,
+          "platform": "2"
+        },
+        {
+          "stationCode": "SMBJ",
+          "stopOrder": 2,
+          "arrivalTime": "00:36",
+          "departureTime": "00:36",
+          "dayOffset": 1,
+          "distanceKm": 259,
+          "platform": "3"
+        },
+        {
+          "stationCode": "LKE",
+          "stopOrder": 3,
+          "arrivalTime": "02:20",
+          "departureTime": "02:20",
+          "dayOffset": 1,
+          "distanceKm": 408,
+          "platform": "4"
+        },
+        {
+          "stationCode": "KOTA",
+          "stopOrder": 4,
+          "arrivalTime": "03:00",
+          "departureTime": "03:10",
+          "dayOffset": 1,
+          "distanceKm": 468,
+          "platform": "5"
+        },
+        {
+          "stationCode": "RMA",
+          "stopOrder": 5,
+          "arrivalTime": "04:17",
+          "departureTime": "04:17",
+          "dayOffset": 1,
+          "distanceKm": 537,
+          "platform": "6"
+        },
+        {
+          "stationCode": "NAD",
+          "stopOrder": 6,
+          "arrivalTime": "06:40",
+          "departureTime": "06:40",
+          "dayOffset": 1,
+          "distanceKm": 689,
+          "platform": "1"
+        },
+        {
+          "stationCode": "RTM",
+          "stopOrder": 7,
+          "arrivalTime": "07:19",
+          "departureTime": "07:19",
+          "dayOffset": 1,
+          "distanceKm": 731,
+          "platform": "2"
+        },
+        {
+          "stationCode": "ANAS",
+          "stopOrder": 8,
+          "arrivalTime": "08:47",
+          "departureTime": "08:47",
+          "dayOffset": 1,
+          "distanceKm": 820,
+          "platform": "3"
+        },
+        {
+          "stationCode": "CPN",
+          "stopOrder": 9,
+          "arrivalTime": "10:45",
+          "departureTime": "10:45",
+          "dayOffset": 1,
+          "distanceKm": 939,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 10,
+          "arrivalTime": "11:18",
+          "departureTime": "11:36",
+          "dayOffset": 1,
+          "distanceKm": 975,
+          "platform": "5"
+        },
+        {
+          "stationCode": "VRE",
+          "stopOrder": 11,
+          "arrivalTime": "12:21",
+          "departureTime": "12:21",
+          "dayOffset": 1,
+          "distanceKm": 1030,
+          "platform": "6"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 12,
+          "arrivalTime": "13:29",
+          "departureTime": "13:29",
+          "dayOffset": 1,
+          "distanceKm": 1111,
+          "platform": "1"
+        },
+        {
+          "stationCode": "BHET",
+          "stopOrder": 13,
+          "arrivalTime": "13:37",
+          "departureTime": "13:37",
+          "dayOffset": 1,
+          "distanceKm": 1121,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BLD",
+          "stopOrder": 14,
+          "arrivalTime": "15:02",
+          "departureTime": "15:02",
+          "dayOffset": 1,
+          "distanceKm": 1222,
+          "platform": "3"
+        },
+        {
+          "stationCode": "NIG",
+          "stopOrder": 15,
+          "arrivalTime": "16:41",
+          "departureTime": "16:41",
+          "dayOffset": 1,
+          "distanceKm": 1332,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 16,
+          "arrivalTime": "17:50",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 1366,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "S1",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "S2",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12954",
+      "trainNumber": "12954",
+      "name": "August Kranti Rajdhani Express",
+      "trainType": "Premium Sample",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "NZM",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "16:55",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "MTJ",
+          "stopOrder": 1,
+          "arrivalTime": "18:38",
+          "departureTime": "18:40",
+          "dayOffset": 0,
+          "distanceKm": 141,
+          "platform": "2"
+        },
+        {
+          "stationCode": "MSRP",
+          "stopOrder": 2,
+          "arrivalTime": "18:45",
+          "departureTime": "18:45",
+          "dayOffset": 0,
+          "distanceKm": 150,
+          "platform": "3"
+        },
+        {
+          "stationCode": "PDZ",
+          "stopOrder": 3,
+          "arrivalTime": "19:52",
+          "departureTime": "19:52",
+          "dayOffset": 0,
+          "distanceKm": 277,
+          "platform": "4"
+        },
+        {
+          "stationCode": "KPZ",
+          "stopOrder": 4,
+          "arrivalTime": "21:25",
+          "departureTime": "21:25",
+          "dayOffset": 0,
+          "distanceKm": 440,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KOTA",
+          "stopOrder": 5,
+          "arrivalTime": "21:45",
+          "departureTime": "21:55",
+          "dayOffset": 0,
+          "distanceKm": 475,
+          "platform": "6"
+        },
+        {
+          "stationCode": "KRLS",
+          "stopOrder": 6,
+          "arrivalTime": "23:08",
+          "departureTime": "23:08",
+          "dayOffset": 0,
+          "distanceKm": 581,
+          "platform": "1"
+        },
+        {
+          "stationCode": "RTM",
+          "stopOrder": 7,
+          "arrivalTime": "00:51",
+          "departureTime": "00:53",
+          "dayOffset": 1,
+          "distanceKm": 724,
+          "platform": "2"
+        },
+        {
+          "stationCode": "MAM",
+          "stopOrder": 8,
+          "arrivalTime": "02:43",
+          "departureTime": "02:43",
+          "dayOffset": 1,
+          "distanceKm": 850,
+          "platform": "3"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 9,
+          "arrivalTime": "04:23",
+          "departureTime": "04:40",
+          "dayOffset": 1,
+          "distanceKm": 966,
+          "platform": "4"
+        },
+        {
+          "stationCode": "VS",
+          "stopOrder": 10,
+          "arrivalTime": "04:42",
+          "departureTime": "04:42",
+          "dayOffset": 1,
+          "distanceKm": 969,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KIM",
+          "stopOrder": 11,
+          "arrivalTime": "05:57",
+          "departureTime": "05:57",
+          "dayOffset": 1,
+          "distanceKm": 1079,
+          "platform": "6"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 12,
+          "arrivalTime": "06:16",
+          "departureTime": "06:21",
+          "dayOffset": 1,
+          "distanceKm": 1104,
+          "platform": "1"
+        },
+        {
+          "stationCode": "DGI",
+          "stopOrder": 13,
+          "arrivalTime": "07:02",
+          "departureTime": "07:02",
+          "dayOffset": 1,
+          "distanceKm": 1168,
+          "platform": "2"
+        },
+        {
+          "stationCode": "KLV",
+          "stopOrder": 14,
+          "arrivalTime": "08:59",
+          "departureTime": "08:59",
+          "dayOffset": 1,
+          "distanceKm": 1297,
+          "platform": "3"
+        },
+        {
+          "stationCode": "STC",
+          "stopOrder": 15,
+          "arrivalTime": "10:15",
+          "departureTime": "10:15",
+          "dayOffset": 1,
+          "distanceKm": 1363,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 16,
+          "arrivalTime": "10:18",
+          "departureTime": "10:18",
+          "dayOffset": 1,
+          "distanceKm": 1365,
+          "platform": "5"
+        },
+        {
+          "stationCode": "DDR",
+          "stopOrder": 17,
+          "arrivalTime": "10:26",
+          "departureTime": "10:26",
+          "dayOffset": 1,
+          "distanceKm": 1370,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BCT",
+          "stopOrder": 18,
+          "arrivalTime": "10:35",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 1377,
+          "platform": "1"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        },
+        {
+          "coachCode": "H1",
+          "classCode": "1A",
+          "seatCount": 12
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12952",
+      "trainNumber": "12952",
+      "name": "Mumbai Rajdhani Express",
+      "trainType": "Premium Sample",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "NDLS",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "16:30",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "NZM",
+          "stopOrder": 1,
+          "arrivalTime": "16:34",
+          "departureTime": "16:34",
+          "dayOffset": 0,
+          "distanceKm": 7,
+          "platform": "2"
+        },
+        {
+          "stationCode": "AJH",
+          "stopOrder": 2,
+          "arrivalTime": "17:39",
+          "departureTime": "17:39",
+          "dayOffset": 0,
+          "distanceKm": 125,
+          "platform": "3"
+        },
+        {
+          "stationCode": "MTJ",
+          "stopOrder": 3,
+          "arrivalTime": "17:51",
+          "departureTime": "17:51",
+          "dayOffset": 0,
+          "distanceKm": 147,
+          "platform": "4"
+        },
+        {
+          "stationCode": "DNHK",
+          "stopOrder": 4,
+          "arrivalTime": "18:48",
+          "departureTime": "18:48",
+          "dayOffset": 0,
+          "distanceKm": 247,
+          "platform": "5"
+        },
+        {
+          "stationCode": "IDG",
+          "stopOrder": 5,
+          "arrivalTime": "20:15",
+          "departureTime": "20:15",
+          "dayOffset": 0,
+          "distanceKm": 405,
+          "platform": "6"
+        },
+        {
+          "stationCode": "KOTA",
+          "stopOrder": 6,
+          "arrivalTime": "20:55",
+          "departureTime": "21:05",
+          "dayOffset": 0,
+          "distanceKm": 476,
+          "platform": "1"
+        },
+        {
+          "stationCode": "RMA",
+          "stopOrder": 7,
+          "arrivalTime": "21:51",
+          "departureTime": "21:51",
+          "dayOffset": 0,
+          "distanceKm": 545,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BRNA",
+          "stopOrder": 8,
+          "arrivalTime": "23:35",
+          "departureTime": "23:35",
+          "dayOffset": 0,
+          "distanceKm": 700,
+          "platform": "3"
+        },
+        {
+          "stationCode": "RTM",
+          "stopOrder": 9,
+          "arrivalTime": "23:56",
+          "departureTime": "23:59",
+          "dayOffset": 0,
+          "distanceKm": 734,
+          "platform": "4"
+        },
+        {
+          "stationCode": "DHD",
+          "stopOrder": 10,
+          "arrivalTime": "01:28",
+          "departureTime": "01:28",
+          "dayOffset": 1,
+          "distanceKm": 839,
+          "platform": "5"
+        },
+        {
+          "stationCode": "AIR",
+          "stopOrder": 11,
+          "arrivalTime": "03:05",
+          "departureTime": "03:05",
+          "dayOffset": 1,
+          "distanceKm": 961,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 12,
+          "arrivalTime": "03:24",
+          "departureTime": "03:40",
+          "dayOffset": 1,
+          "distanceKm": 977,
+          "platform": "1"
+        },
+        {
+          "stationCode": "AKV",
+          "stopOrder": 13,
+          "arrivalTime": "04:36",
+          "departureTime": "04:36",
+          "dayOffset": 1,
+          "distanceKm": 1061,
+          "platform": "2"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 14,
+          "arrivalTime": "05:11",
+          "departureTime": "05:14",
+          "dayOffset": 1,
+          "distanceKm": 1114,
+          "platform": "3"
+        },
+        {
+          "stationCode": "ACL",
+          "stopOrder": 15,
+          "arrivalTime": "05:46",
+          "departureTime": "05:46",
+          "dayOffset": 1,
+          "distanceKm": 1158,
+          "platform": "4"
+        },
+        {
+          "stationCode": "VGN",
+          "stopOrder": 16,
+          "arrivalTime": "07:14",
+          "departureTime": "07:14",
+          "dayOffset": 1,
+          "distanceKm": 1274,
+          "platform": "5"
+        },
+        {
+          "stationCode": "GMN",
+          "stopOrder": 17,
+          "arrivalTime": "08:19",
+          "departureTime": "08:19",
+          "dayOffset": 1,
+          "distanceKm": 1360,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 18,
+          "arrivalTime": "08:27",
+          "departureTime": "08:27",
+          "dayOffset": 1,
+          "distanceKm": 1373,
+          "platform": "1"
+        },
+        {
+          "stationCode": "DDR",
+          "stopOrder": 19,
+          "arrivalTime": "08:31",
+          "departureTime": "08:31",
+          "dayOffset": 1,
+          "distanceKm": 1378,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BCT",
+          "stopOrder": 20,
+          "arrivalTime": "08:35",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 1384,
+          "platform": "3"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        },
+        {
+          "coachCode": "H1",
+          "classCode": "1A",
+          "seatCount": 12
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12901",
+      "trainNumber": "12901",
+      "name": "Gujarat Mail",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "BCT",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "21:45",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "DDR",
+          "stopOrder": 1,
+          "arrivalTime": "21:58",
+          "departureTime": "22:00",
+          "dayOffset": 0,
+          "distanceKm": 6,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 2,
+          "arrivalTime": "22:11",
+          "departureTime": "22:11",
+          "dayOffset": 0,
+          "distanceKm": 11,
+          "platform": "3"
+        },
+        {
+          "stationCode": "KHAR",
+          "stopOrder": 3,
+          "arrivalTime": "22:12",
+          "departureTime": "22:12",
+          "dayOffset": 0,
+          "distanceKm": 12,
+          "platform": "4"
+        },
+        {
+          "stationCode": "DIC",
+          "stopOrder": 4,
+          "arrivalTime": "22:55",
+          "departureTime": "22:55",
+          "dayOffset": 0,
+          "distanceKm": 32,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KLV",
+          "stopOrder": 5,
+          "arrivalTime": "23:35",
+          "departureTime": "23:35",
+          "dayOffset": 0,
+          "distanceKm": 76,
+          "platform": "6"
+        },
+        {
+          "stationCode": "SJN",
+          "stopOrder": 6,
+          "arrivalTime": "00:27",
+          "departureTime": "00:27",
+          "dayOffset": 1,
+          "distanceKm": 140,
+          "platform": "1"
+        },
+        {
+          "stationCode": "JRS",
+          "stopOrder": 7,
+          "arrivalTime": "01:14",
+          "departureTime": "01:14",
+          "dayOffset": 1,
+          "distanceKm": 203,
+          "platform": "2"
+        },
+        {
+          "stationCode": "UDN",
+          "stopOrder": 8,
+          "arrivalTime": "02:05",
+          "departureTime": "02:05",
+          "dayOffset": 1,
+          "distanceKm": 255,
+          "platform": "3"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 9,
+          "arrivalTime": "02:10",
+          "departureTime": "02:15",
+          "dayOffset": 1,
+          "distanceKm": 259,
+          "platform": "4"
+        },
+        {
+          "stationCode": "HAT",
+          "stopOrder": 10,
+          "arrivalTime": "02:52",
+          "departureTime": "02:52",
+          "dayOffset": 1,
+          "distanceKm": 295,
+          "platform": "5"
+        },
+        {
+          "stationCode": "MYGL",
+          "stopOrder": 11,
+          "arrivalTime": "03:51",
+          "departureTime": "03:51",
+          "dayOffset": 1,
+          "distanceKm": 359,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 12,
+          "arrivalTime": "04:15",
+          "departureTime": "04:20",
+          "dayOffset": 1,
+          "distanceKm": 390,
+          "platform": "1"
+        },
+        {
+          "stationCode": "RNO",
+          "stopOrder": 13,
+          "arrivalTime": "04:30",
+          "departureTime": "04:30",
+          "dayOffset": 1,
+          "distanceKm": 402,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GTE",
+          "stopOrder": 14,
+          "arrivalTime": "05:26",
+          "departureTime": "05:26",
+          "dayOffset": 1,
+          "distanceKm": 454,
+          "platform": "3"
+        },
+        {
+          "stationCode": "ADI",
+          "stopOrder": 15,
+          "arrivalTime": "06:25",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 491,
+          "platform": "4"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "S1",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "S2",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        },
+        {
+          "coachCode": "H1",
+          "classCode": "1A",
+          "seatCount": 12
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-19143",
+      "trainNumber": "19143",
+      "name": "Lokshakti Express",
+      "trainType": "Express",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "19:40",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "KILE",
+          "stopOrder": 1,
+          "arrivalTime": "20:19",
+          "departureTime": "20:19",
+          "dayOffset": 0,
+          "distanceKm": 16,
+          "platform": "2"
+        },
+        {
+          "stationCode": "VR",
+          "stopOrder": 2,
+          "arrivalTime": "20:56",
+          "departureTime": "20:58",
+          "dayOffset": 0,
+          "distanceKm": 45,
+          "platform": "3"
+        },
+        {
+          "stationCode": "DRD",
+          "stopOrder": 3,
+          "arrivalTime": "22:01",
+          "departureTime": "22:03",
+          "dayOffset": 0,
+          "distanceKm": 106,
+          "platform": "4"
+        },
+        {
+          "stationCode": "UVD",
+          "stopOrder": 4,
+          "arrivalTime": "22:50",
+          "departureTime": "22:50",
+          "dayOffset": 0,
+          "distanceKm": 163,
+          "platform": "5"
+        },
+        {
+          "stationCode": "ACL",
+          "stopOrder": 5,
+          "arrivalTime": "23:33",
+          "departureTime": "23:33",
+          "dayOffset": 0,
+          "distanceKm": 206,
+          "platform": "6"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 6,
+          "arrivalTime": "00:27",
+          "departureTime": "00:32",
+          "dayOffset": 1,
+          "distanceKm": 249,
+          "platform": "1"
+        },
+        {
+          "stationCode": "URN",
+          "stopOrder": 7,
+          "arrivalTime": "00:35",
+          "departureTime": "00:35",
+          "dayOffset": 1,
+          "distanceKm": 252,
+          "platform": "2"
+        },
+        {
+          "stationCode": "PAO",
+          "stopOrder": 8,
+          "arrivalTime": "01:10",
+          "departureTime": "01:10",
+          "dayOffset": 1,
+          "distanceKm": 289,
+          "platform": "3"
+        },
+        {
+          "stationCode": "MYGL",
+          "stopOrder": 9,
+          "arrivalTime": "02:07",
+          "departureTime": "02:07",
+          "dayOffset": 1,
+          "distanceKm": 349,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 10,
+          "arrivalTime": "02:32",
+          "departureTime": "02:37",
+          "dayOffset": 1,
+          "distanceKm": 379,
+          "platform": "5"
+        },
+        {
+          "stationCode": "BJW",
+          "stopOrder": 11,
+          "arrivalTime": "02:44",
+          "departureTime": "02:44",
+          "dayOffset": 1,
+          "distanceKm": 387,
+          "platform": "6"
+        },
+        {
+          "stationCode": "UTD",
+          "stopOrder": 12,
+          "arrivalTime": "03:24",
+          "departureTime": "03:24",
+          "dayOffset": 1,
+          "distanceKm": 429,
+          "platform": "1"
+        },
+        {
+          "stationCode": "VTA",
+          "stopOrder": 13,
+          "arrivalTime": "04:22",
+          "departureTime": "04:22",
+          "dayOffset": 1,
+          "distanceKm": 473,
+          "platform": "2"
+        },
+        {
+          "stationCode": "ADI",
+          "stopOrder": 14,
+          "arrivalTime": "04:50",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 481,
+          "platform": "3"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "S1",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "S2",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-12902",
+      "trainNumber": "12902",
+      "name": "Gujarat Mail",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "ADI",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "22:00",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "ND",
+          "stopOrder": 1,
+          "arrivalTime": "22:58",
+          "departureTime": "23:00",
+          "dayOffset": 0,
+          "distanceKm": 46,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BJW",
+          "stopOrder": 2,
+          "arrivalTime": "23:56",
+          "departureTime": "23:56",
+          "dayOffset": 0,
+          "distanceKm": 94,
+          "platform": "3"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 3,
+          "arrivalTime": "00:05",
+          "departureTime": "00:10",
+          "dayOffset": 1,
+          "distanceKm": 102,
+          "platform": "4"
+        },
+        {
+          "stationCode": "LKD",
+          "stopOrder": 4,
+          "arrivalTime": "00:37",
+          "departureTime": "00:37",
+          "dayOffset": 1,
+          "distanceKm": 139,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KSB",
+          "stopOrder": 5,
+          "arrivalTime": "01:29",
+          "departureTime": "01:29",
+          "dayOffset": 1,
+          "distanceKm": 201,
+          "platform": "6"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 6,
+          "arrivalTime": "02:00",
+          "departureTime": "02:05",
+          "dayOffset": 1,
+          "distanceKm": 232,
+          "platform": "1"
+        },
+        {
+          "stationCode": "BHET",
+          "stopOrder": 7,
+          "arrivalTime": "02:11",
+          "departureTime": "02:11",
+          "dayOffset": 1,
+          "distanceKm": 242,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DGI",
+          "stopOrder": 8,
+          "arrivalTime": "02:48",
+          "departureTime": "02:48",
+          "dayOffset": 1,
+          "distanceKm": 293,
+          "platform": "3"
+        },
+        {
+          "stationCode": "UBR",
+          "stopOrder": 9,
+          "arrivalTime": "03:38",
+          "departureTime": "03:38",
+          "dayOffset": 1,
+          "distanceKm": 356,
+          "platform": "4"
+        },
+        {
+          "stationCode": "SAH",
+          "stopOrder": 10,
+          "arrivalTime": "04:37",
+          "departureTime": "04:37",
+          "dayOffset": 1,
+          "distanceKm": 421,
+          "platform": "5"
+        },
+        {
+          "stationCode": "BVI",
+          "stopOrder": 11,
+          "arrivalTime": "05:14",
+          "departureTime": "05:16",
+          "dayOffset": 1,
+          "distanceKm": 461,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 12,
+          "arrivalTime": "05:41",
+          "departureTime": "05:41",
+          "dayOffset": 1,
+          "distanceKm": 480,
+          "platform": "1"
+        },
+        {
+          "stationCode": "DDR",
+          "stopOrder": 13,
+          "arrivalTime": "05:48",
+          "departureTime": "05:50",
+          "dayOffset": 1,
+          "distanceKm": 485,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BCT",
+          "stopOrder": 14,
+          "arrivalTime": "06:45",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 491,
+          "platform": "3"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "S1",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "S2",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        },
+        {
+          "coachCode": "H1",
+          "classCode": "1A",
+          "seatCount": 12
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-19144",
+      "trainNumber": "19144",
+      "name": "Lokshakti Express",
+      "trainType": "Express",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "ADI",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "21:05",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "GTE",
+          "stopOrder": 1,
+          "arrivalTime": "21:46",
+          "departureTime": "21:46",
+          "dayOffset": 0,
+          "distanceKm": 37,
+          "platform": "2"
+        },
+        {
+          "stationCode": "NDR",
+          "stopOrder": 2,
+          "arrivalTime": "22:46",
+          "departureTime": "22:46",
+          "dayOffset": 0,
+          "distanceKm": 86,
+          "platform": "3"
+        },
+        {
+          "stationCode": "BRC",
+          "stopOrder": 3,
+          "arrivalTime": "23:05",
+          "departureTime": "23:10",
+          "dayOffset": 0,
+          "distanceKm": 102,
+          "platform": "4"
+        },
+        {
+          "stationCode": "KSPR",
+          "stopOrder": 4,
+          "arrivalTime": "23:26",
+          "departureTime": "23:26",
+          "dayOffset": 0,
+          "distanceKm": 124,
+          "platform": "5"
+        },
+        {
+          "stationCode": "BH",
+          "stopOrder": 5,
+          "arrivalTime": "00:02",
+          "departureTime": "00:04",
+          "dayOffset": 1,
+          "distanceKm": 173,
+          "platform": "6"
+        },
+        {
+          "stationCode": "GTX",
+          "stopOrder": 6,
+          "arrivalTime": "00:52",
+          "departureTime": "00:52",
+          "dayOffset": 1,
+          "distanceKm": 222,
+          "platform": "1"
+        },
+        {
+          "stationCode": "ST",
+          "stopOrder": 7,
+          "arrivalTime": "01:05",
+          "departureTime": "01:10",
+          "dayOffset": 1,
+          "distanceKm": 232,
+          "platform": "2"
+        },
+        {
+          "stationCode": "NVS",
+          "stopOrder": 8,
+          "arrivalTime": "01:42",
+          "departureTime": "01:44",
+          "dayOffset": 1,
+          "distanceKm": 263,
+          "platform": "3"
+        },
+        {
+          "stationCode": "ATUL",
+          "stopOrder": 9,
+          "arrivalTime": "02:48",
+          "departureTime": "02:48",
+          "dayOffset": 1,
+          "distanceKm": 309,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BRRD",
+          "stopOrder": 10,
+          "arrivalTime": "03:30",
+          "departureTime": "03:30",
+          "dayOffset": 1,
+          "distanceKm": 360,
+          "platform": "5"
+        },
+        {
+          "stationCode": "SAH",
+          "stopOrder": 11,
+          "arrivalTime": "04:22",
+          "departureTime": "04:24",
+          "dayOffset": 1,
+          "distanceKm": 422,
+          "platform": "6"
+        },
+        {
+          "stationCode": "DIC",
+          "stopOrder": 12,
+          "arrivalTime": "05:05",
+          "departureTime": "05:05",
+          "dayOffset": 1,
+          "distanceKm": 459,
+          "platform": "1"
+        },
+        {
+          "stationCode": "STC",
+          "stopOrder": 13,
+          "arrivalTime": "05:52",
+          "departureTime": "05:52",
+          "dayOffset": 1,
+          "distanceKm": 479,
+          "platform": "2"
+        },
+        {
+          "stationCode": "BDTS",
+          "stopOrder": 14,
+          "arrivalTime": "06:05",
+          "departureTime": null,
+          "dayOffset": 1,
+          "distanceKm": 481,
+          "platform": "3"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "S1",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "S2",
+          "classCode": "SL",
+          "seatCount": 32
+        },
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-09722",
+      "trainNumber": "09722",
+      "name": "Delhi Sarai Rohilla -jaipur SF Special",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "DEE",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "17:35",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "PM",
+          "stopOrder": 1,
+          "arrivalTime": "17:58",
+          "departureTime": "17:58",
+          "dayOffset": 0,
+          "distanceKm": 13,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GHH",
+          "stopOrder": 2,
+          "arrivalTime": "18:17",
+          "departureTime": "18:17",
+          "dayOffset": 0,
+          "distanceKm": 37,
+          "platform": "3"
+        },
+        {
+          "stationCode": "IHP",
+          "stopOrder": 3,
+          "arrivalTime": "18:37",
+          "departureTime": "18:37",
+          "dayOffset": 0,
+          "distanceKm": 63,
+          "platform": "4"
+        },
+        {
+          "stationCode": "BWL",
+          "stopOrder": 4,
+          "arrivalTime": "19:04",
+          "departureTime": "19:04",
+          "dayOffset": 0,
+          "distanceKm": 96,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KRH",
+          "stopOrder": 5,
+          "arrivalTime": "19:30",
+          "departureTime": "19:30",
+          "dayOffset": 0,
+          "distanceKm": 128,
+          "platform": "6"
+        },
+        {
+          "stationCode": "MKH",
+          "stopOrder": 6,
+          "arrivalTime": "20:08",
+          "departureTime": "20:08",
+          "dayOffset": 0,
+          "distanceKm": 176,
+          "platform": "1"
+        },
+        {
+          "stationCode": "GLNA",
+          "stopOrder": 7,
+          "arrivalTime": "20:36",
+          "departureTime": "20:36",
+          "dayOffset": 0,
+          "distanceKm": 210,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DO",
+          "stopOrder": 8,
+          "arrivalTime": "21:06",
+          "departureTime": "21:06",
+          "dayOffset": 0,
+          "distanceKm": 244,
+          "platform": "3"
+        },
+        {
+          "stationCode": "BAI",
+          "stopOrder": 9,
+          "arrivalTime": "21:29",
+          "departureTime": "21:29",
+          "dayOffset": 0,
+          "distanceKm": 274,
+          "platform": "4"
+        },
+        {
+          "stationCode": "JP",
+          "stopOrder": 10,
+          "arrivalTime": "22:05",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 303,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "tr-09721",
+      "trainNumber": "09721",
+      "name": "Jaipur Delhi Sarai Rohilla SF Special",
+      "trainType": "Superfast",
+      "runsOnDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stops": [
+        {
+          "stationCode": "JP",
+          "stopOrder": 0,
+          "arrivalTime": null,
+          "departureTime": "06:00",
+          "dayOffset": 0,
+          "distanceKm": 0,
+          "platform": "1"
+        },
+        {
+          "stationCode": "BAI",
+          "stopOrder": 1,
+          "arrivalTime": "06:33",
+          "departureTime": "06:33",
+          "dayOffset": 0,
+          "distanceKm": 29,
+          "platform": "2"
+        },
+        {
+          "stationCode": "DO",
+          "stopOrder": 2,
+          "arrivalTime": "06:57",
+          "departureTime": "06:57",
+          "dayOffset": 0,
+          "distanceKm": 59,
+          "platform": "3"
+        },
+        {
+          "stationCode": "GLNA",
+          "stopOrder": 3,
+          "arrivalTime": "07:26",
+          "departureTime": "07:26",
+          "dayOffset": 0,
+          "distanceKm": 93,
+          "platform": "4"
+        },
+        {
+          "stationCode": "MKH",
+          "stopOrder": 4,
+          "arrivalTime": "07:54",
+          "departureTime": "07:54",
+          "dayOffset": 0,
+          "distanceKm": 127,
+          "platform": "5"
+        },
+        {
+          "stationCode": "KRH",
+          "stopOrder": 5,
+          "arrivalTime": "08:31",
+          "departureTime": "08:31",
+          "dayOffset": 0,
+          "distanceKm": 175,
+          "platform": "6"
+        },
+        {
+          "stationCode": "BWL",
+          "stopOrder": 6,
+          "arrivalTime": "08:58",
+          "departureTime": "08:58",
+          "dayOffset": 0,
+          "distanceKm": 207,
+          "platform": "1"
+        },
+        {
+          "stationCode": "IHP",
+          "stopOrder": 7,
+          "arrivalTime": "09:24",
+          "departureTime": "09:24",
+          "dayOffset": 0,
+          "distanceKm": 240,
+          "platform": "2"
+        },
+        {
+          "stationCode": "GHH",
+          "stopOrder": 8,
+          "arrivalTime": "09:44",
+          "departureTime": "09:44",
+          "dayOffset": 0,
+          "distanceKm": 266,
+          "platform": "3"
+        },
+        {
+          "stationCode": "PM",
+          "stopOrder": 9,
+          "arrivalTime": "10:02",
+          "departureTime": "10:02",
+          "dayOffset": 0,
+          "distanceKm": 290,
+          "platform": "4"
+        },
+        {
+          "stationCode": "DEE",
+          "stopOrder": 10,
+          "arrivalTime": "10:30",
+          "departureTime": null,
+          "dayOffset": 0,
+          "distanceKm": 303,
+          "platform": "5"
+        }
+      ],
+      "coachTemplates": [
+        {
+          "coachCode": "D1",
+          "classCode": "2S",
+          "seatCount": 30
+        },
+        {
+          "coachCode": "C1",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "C2",
+          "classCode": "CC",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "B1",
+          "classCode": "3A",
+          "seatCount": 24
+        },
+        {
+          "coachCode": "A1",
+          "classCode": "2A",
+          "seatCount": 16
+        }
+      ],
+      "isSample": true
+    }
+  ]
+}
